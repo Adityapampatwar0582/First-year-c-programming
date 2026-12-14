@@ -1,7 +1,7 @@
 #include<stdio.h>
-int fact(int n){
+int fact(int c){
 	int factorial=1;
-	for(int i=1;i<=n;i++){
+	for(int i=1;i<=c;i++){
 		factorial=factorial*i;
 	}
 	return factorial;
